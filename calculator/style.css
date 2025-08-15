@@ -1,0 +1,230 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #d3d3d3; /* light grey */
+}
+
+/* Navbar */
+nav {
+  background: #000;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  align-items: center;
+}
+
+nav .logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+nav ul li a:hover {
+  color: #aaa;
+}
+
+/* Container */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.promo {
+  font-size: 22px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Calculator */
+.calculator {
+  background-color: black;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  width: 320px;
+}
+
+/* Casio-like Screen */
+.screen {
+  background-color: #9fd4af;
+  color: #1a1a1a;
+  font-size: 28px;
+  text-align: right;
+  padding: 15px 10px;
+  margin-bottom: 20px;
+  border: 2px inset #aaa;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  height: 50px;
+  overflow-x: auto;
+}
+
+/* Buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  padding: 18px;
+  font-size: 18px;
+  border: none;
+  background: grey;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #666;
+}
+
+.zero-btn {
+  grid-column: span 2;
+}
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .promo {
+  color: #e0e0e0;
+}
+
+body.dark-mode nav {
+  background: #1f1f1f;
+  color: white;
+}
+
+body.dark-mode nav ul li a {
+  color: #ddd;
+}
+
+body.dark-mode nav ul li a:hover {
+  color: #999;
+}
+
+body.dark-mode .calculator {
+  background-color: #222;
+  box-shadow: 0 10px 25px rgba(255,255,255,0.1);
+}
+
+body.dark-mode .screen {
+  background-color: #333;
+  color: #0f0;
+  border: 2px inset #555;
+}
+
+body.dark-mode button {
+  background: #444;
+  color: #fff;
+}
+
+body.dark-mode button:hover {
+  background: #666;
+}
+/* History Section */
+.history-section {
+  margin-top: 40px;
+  width: 320px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.history-section h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #222;
+}
+
+#history-list {
+  list-style: none;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  color: #333;
+}
+
+#history-list li {
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Dark Mode Support for History */
+body.dark-mode .history-section {
+  background: #1e1e1e;
+  color: white;
+}
+
+body.dark-mode #history-list li {
+  border-bottom: 1px solid #444;
+  color: #eee;
+}
+/* History inside Calculator Box */
+.calc-history {
+  margin-top: 20px;
+  background: #1c1c1c;
+  padding: 10px;
+  border-radius: 10px;
+  max-height: 120px;
+  overflow-y: auto;
+  color: #ccc;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+}
+
+.calc-history h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #f0f0f0;
+  text-align: center;
+}
+
+.calc-history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.calc-history ul li {
+  padding: 3px 0;
+  border-bottom: 1px solid #333;
+}
+
+/* Dark mode for embedded history */
+body.dark-mode .calc-history {
+  background: #2a2a2a;
+  color: #eee;
+}
+
+body.dark-mode .calc-history ul li {
+  border-color: #444;
+}
